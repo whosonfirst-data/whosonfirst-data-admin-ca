@@ -9,7 +9,20 @@
     "geom:bbox":"-80.9973,46.64499,-80.9973,46.64499",
     "geom:latitude":46.64499,
     "geom:longitude":-80.9973,
+    "gn:admin1_code":"08",
+    "gn:admin2_code":"3553",
+    "gn:asciiname":"Valley East",
+    "gn:country_code":"CA",
+    "gn:dem":291,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12070764,
+    "gn:latitude":46.64499,
+    "gn:longitude":-80.9973,
+    "gn:modification_date":"2026-08-02",
+    "gn:name":"Valley East",
     "gn:population":17451,
+    "gn:timezone":"America/Toronto",
     "iso:country":"CA",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF county 890458085 (Greater Sudbury / Grand Sudbury), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12070764: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12070764"
         }
     ],
     "mz:is_current":1,
@@ -56,7 +74,7 @@
         }
     ],
     "wof:id":9895092723,
-    "wof:lastmodified":1795747280,
+    "wof:lastmodified":1795932392,
     "wof:name":"Valley East",
     "wof:parent_id":890458085,
     "wof:placetype":"locality",

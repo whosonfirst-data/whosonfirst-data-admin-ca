@@ -9,7 +9,20 @@
     "geom:bbox":"-123.94739,49.1474,-123.94739,49.1474",
     "geom:latitude":49.1474,
     "geom:longitude":-123.94739,
+    "gn:admin1_code":"02",
+    "gn:admin2_code":"5921",
+    "gn:asciiname":"Harewood",
+    "gn:country_code":"CA",
+    "gn:dem":61,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLG",
+    "gn:geonameid":13512378,
+    "gn:latitude":49.1474,
+    "gn:longitude":-123.94739,
+    "gn:modification_date":"2025-08-16",
+    "gn:name":"Harewood",
     "gn:population":8769,
+    "gn:timezone":"America/Vancouver",
     "iso:country":"CA",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF county 890457881 (Nanaimo), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13512378: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13512378"
         }
     ],
     "mz:is_current":1,
@@ -56,7 +74,7 @@
         }
     ],
     "wof:id":9895092724,
-    "wof:lastmodified":1795747280,
+    "wof:lastmodified":1795932392,
     "wof:name":"Harewood",
     "wof:parent_id":890457881,
     "wof:placetype":"locality",

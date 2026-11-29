@@ -9,7 +9,20 @@
     "geom:bbox":"-75.68725,45.3921,-75.68725,45.3921",
     "geom:latitude":45.3921,
     "geom:longitude":-75.68725,
+    "gn:admin1_code":"08",
+    "gn:admin2_code":"3506",
+    "gn:asciiname":"Ottawa South",
+    "gn:country_code":"CA",
+    "gn:dem":62,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":6094835,
+    "gn:latitude":45.3921,
+    "gn:longitude":-75.68725,
+    "gn:modification_date":"2025-11-12",
+    "gn:name":"Ottawa South",
     "gn:population":125090,
+    "gn:timezone":"America/Toronto",
     "iso:country":"CA",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF county 890458681 (Ottawa), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 6094835: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/6094835"
         }
     ],
     "mz:is_current":1,
@@ -56,7 +74,7 @@
         }
     ],
     "wof:id":9895092722,
-    "wof:lastmodified":1795747280,
+    "wof:lastmodified":1795932392,
     "wof:name":"Ottawa South",
     "wof:parent_id":890458681,
     "wof:placetype":"locality",
