@@ -66,7 +66,7 @@
         "gp:id":29375165,
         "qs_pg:id":1111209,
         "statcan:cduid":"2473",
-        "wd:id":"Q16842973",
+        "wd:id":"Q1517947",
         "wk:page":"Th\u00e9r\u00e8se-De Blainville"
     },
     "wof:concordances_official":"statcan:cduid",
@@ -85,7 +85,7 @@
         }
     ],
     "wof:id":890457823,
-    "wof:lastmodified":1695886404,
+    "wof:lastmodified":1796135517,
     "wof:name":"Thresce-De Blainville",
     "wof:parent_id":136251273,
     "wof:placetype":"county",

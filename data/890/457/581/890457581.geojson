@@ -44,9 +44,6 @@
     "name:ang_x_preferred":[
         "Bruce"
     ],
-    "name:ara_x_preferred":[
-        "\u0628\u0631\u0648\u0633"
-    ],
     "name:arg_x_preferred":[
         "Bruce"
     ],
@@ -85,9 +82,6 @@
     ],
     "name:bel_x_preferred":[
         "\u0411\u0440\u0443\u0441"
-    ],
-    "name:ben_x_preferred":[
-        "\u09ac\u09cd\u09b0\u09c1\u09b8"
     ],
     "name:bis_x_preferred":[
         "Bruce"
@@ -179,9 +173,6 @@
     "name:fao_x_preferred":[
         "Bruce"
     ],
-    "name:fas_x_preferred":[
-        "\u0628\u0631\u0648\u0633"
-    ],
     "name:fij_x_preferred":[
         "Bruce"
     ],
@@ -245,9 +236,6 @@
     "name:haw_x_preferred":[
         "Bruce"
     ],
-    "name:heb_x_preferred":[
-        "\u05d1\u05e8\u05d5\u05e1"
-    ],
     "name:her_x_preferred":[
         "Bruce"
     ],
@@ -308,9 +296,6 @@
     "name:jbo_x_preferred":[
         "Bruce"
     ],
-    "name:jpn_x_preferred":[
-        "\u30d6\u30eb\u30fc\u30b9"
-    ],
     "name:jut_x_preferred":[
         "Bruce"
     ],
@@ -322,9 +307,6 @@
     ],
     "name:kal_x_preferred":[
         "Bruce"
-    ],
-    "name:kat_x_preferred":[
-        "\u10d1\u10e0\u10d8\u10e3\u10e1\u10d8"
     ],
     "name:kau_x_preferred":[
         "Bruce"
@@ -542,9 +524,6 @@
     "name:rup_x_preferred":[
         "Bruce"
     ],
-    "name:rus_x_preferred":[
-        "\u0411\u0440\u044e\u0441"
-    ],
     "name:sag_x_preferred":[
         "Bruce"
     ],
@@ -635,9 +614,6 @@
     "name:tah_x_preferred":[
         "Bruce"
     ],
-    "name:tat_x_preferred":[
-        "\u0411\u0440\u04af\u0441"
-    ],
     "name:tet_x_preferred":[
         "Bruce"
     ],
@@ -661,9 +637,6 @@
     ],
     "name:twi_x_preferred":[
         "Bruce"
-    ],
-    "name:ukr_x_preferred":[
-        "\u0411\u0440\u044e\u0441"
     ],
     "name:vec_x_preferred":[
         "Bruce"
@@ -704,9 +677,6 @@
     "name:zea_x_preferred":[
         "Bruce"
     ],
-    "name:zho_x_preferred":[
-        "\u5e03\u9c81\u65af"
-    ],
     "name:zul_x_preferred":[
         "Bruce"
     ],
@@ -741,7 +711,7 @@
         "gp:id":29375185,
         "qs_pg:id":890842,
         "statcan:cduid":"3541",
-        "wd:id":"Q579371",
+        "wd:id":"Q991601",
         "wk:page":"Bruce"
     },
     "wof:concordances_official":"statcan:cduid",
@@ -760,7 +730,7 @@
         }
     ],
     "wof:id":890457581,
-    "wof:lastmodified":1695886396,
+    "wof:lastmodified":1796135517,
     "wof:name":"Bruce",
     "wof:parent_id":85682057,
     "wof:placetype":"county",

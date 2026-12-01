@@ -26,17 +26,8 @@
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":6.0,
-    "name:ara_x_preferred":[
-        "\u0628\u0648\u0646\u062a\u064a\u0627\u0643"
-    ],
     "name:ast_x_preferred":[
         "Pontiac"
-    ],
-    "name:azb_x_preferred":[
-        "\u067e\u0648\u0646\u062a\u06cc\u0627\u06a9"
-    ],
-    "name:aze_x_preferred":[
-        "Pontiak"
     ],
     "name:bel_x_preferred":[
         "Pontiac"
@@ -46,9 +37,6 @@
     ],
     "name:bos_x_preferred":[
         "Pontiac"
-    ],
-    "name:bul_x_preferred":[
-        "\u041f\u043e\u043d\u0442\u0438\u0430\u043a"
     ],
     "name:cat_x_preferred":[
         "Pontiac"
@@ -74,9 +62,6 @@
     "name:est_x_preferred":[
         "Pontiac"
     ],
-    "name:fas_x_preferred":[
-        "\u067e\u0648\u0646\u062a\u06cc\u0627\u06a9"
-    ],
     "name:fin_x_preferred":[
         "Pontiac"
     ],
@@ -85,9 +70,6 @@
     ],
     "name:hat_x_preferred":[
         "Pontiac"
-    ],
-    "name:heb_x_preferred":[
-        "\u05e4\u05d5\u05e0\u05d8\u05d9\u05d0\u05e7"
     ],
     "name:hin_x_preferred":[
         "\u092a\u094b\u0902\u091f\u093f\u092f\u093e\u0915"
@@ -103,12 +85,6 @@
     ],
     "name:ita_x_preferred":[
         "Pontiac"
-    ],
-    "name:jpn_x_preferred":[
-        "\u30dd\u30f3\u30c6\u30a3\u30a2\u30c3\u30af"
-    ],
-    "name:kor_x_preferred":[
-        "\ud3f0\ud2f0\uc561"
     ],
     "name:lit_x_preferred":[
         "Pontiac"
@@ -164,9 +140,6 @@
     "name:ukr_x_preferred":[
         "Pontiac"
     ],
-    "name:zho_x_preferred":[
-        "\u9f90\u8482\u514b"
-    ],
     "qs:name":"Pontiac",
     "qs:name_adm0":"Canada",
     "qs:name_adm1":"Qu\u00e9bec",
@@ -198,7 +171,7 @@
         "gp:id":29375244,
         "qs_pg:id":1290422,
         "statcan:cduid":"2484",
-        "wd:id":"Q40990",
+        "wd:id":"Q1517934",
         "wk:page":"Pontiac"
     },
     "wof:concordances_official":"statcan:cduid",
@@ -217,7 +190,7 @@
         }
     ],
     "wof:id":890456475,
-    "wof:lastmodified":1695886498,
+    "wof:lastmodified":1796135517,
     "wof:name":"Pontiac",
     "wof:parent_id":136251273,
     "wof:placetype":"county",
