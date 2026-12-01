@@ -26,47 +26,8 @@
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":6.0,
-    "name:arz_x_preferred":[
-        "\u0631\u0648\u0628\u064a\u0631\u062a \u0643\u0644\u064a\u062a\u0634"
-    ],
-    "name:ast_x_preferred":[
-        "Robert Cliche"
-    ],
-    "name:cat_x_preferred":[
-        "Robert Cliche"
-    ],
-    "name:deu_x_preferred":[
-        "Robert Cliche"
-    ],
     "name:eng_x_preferred":[
         "Robert-Cliche"
-    ],
-    "name:eng_x_variant":[
-        "Robert Cliche"
-    ],
-    "name:fra_x_preferred":[
-        "Robert Cliche"
-    ],
-    "name:gle_x_preferred":[
-        "Robert Cliche"
-    ],
-    "name:nld_x_preferred":[
-        "Robert Cliche"
-    ],
-    "name:pap_x_preferred":[
-        "Robert Cliche"
-    ],
-    "name:por_x_preferred":[
-        "Robert Cliche"
-    ],
-    "name:slv_x_preferred":[
-        "Robert Cliche"
-    ],
-    "name:spa_x_preferred":[
-        "Robert Cliche"
-    ],
-    "name:sqi_x_preferred":[
-        "Robert Cliche"
     ],
     "qs:name":"Robert-Cliche",
     "qs:name_adm0":"Canada",
@@ -99,7 +60,7 @@
         "gp:id":29375103,
         "qs_pg:id":1111197,
         "statcan:cduid":"2427",
-        "wd:id":"Q3434815",
+        "wd:id":"Q1517280",
         "wk:page":"Robert Cliche"
     },
     "wof:concordances_official":"statcan:cduid",
@@ -118,7 +79,7 @@
         }
     ],
     "wof:id":890457809,
-    "wof:lastmodified":1695886409,
+    "wof:lastmodified":1796135517,
     "wof:name":"Robert-Cliche",
     "wof:parent_id":136251273,
     "wof:placetype":"county",

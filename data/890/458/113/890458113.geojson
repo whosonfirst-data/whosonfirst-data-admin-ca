@@ -87,7 +87,7 @@
         "gp:id":29375210,
         "qs_pg:id":890834,
         "statcan:cduid":"5937",
-        "wd:id":"Q7056212",
+        "wd:id":"Q2138257",
         "wk:page":"North Okanagan"
     },
     "wof:concordances_official":"statcan:cduid",
@@ -110,7 +110,7 @@
         }
     ],
     "wof:id":890458113,
-    "wof:lastmodified":1695886501,
+    "wof:lastmodified":1796135517,
     "wof:name":"North Okanagan",
     "wof:parent_id":85682117,
     "wof:placetype":"county",
